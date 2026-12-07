@@ -1,0 +1,2 @@
+# .github
+MariMap organisation profile
