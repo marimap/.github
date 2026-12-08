@@ -1,0 +1,10 @@
+.DS_Store
+
+# AI tooling config
+.claude/
+CLAUDE.md
+AGENTS.md
+.cursorrules
+.cursor/
+.aider*
+copilot-*
